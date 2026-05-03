@@ -1,0 +1,18 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Reproducible local/generated artifacts.
+data/
+
+# Local secrets and runner configuration.
+.env
+.env.*
+*.env
+runner.env
+
+# OS/editor noise.
+.DS_Store
+*.swp
+*~

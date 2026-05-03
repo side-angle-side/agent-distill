@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+uv sync --dev
+uv run pytest -q "$@"
+
